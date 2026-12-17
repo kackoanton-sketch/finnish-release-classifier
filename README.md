@@ -78,10 +78,10 @@ Some examples, with the median move against the market and the median length in 
 | Decline: series of negative news | 362 | -49% | 250 days |
 | Decline: profit warning or guidance cut | 154 | -49% | 297 days |
 
-One company as an example. Finnair's share went through five long episodes between 2006 and 2014, each sorted
-into a different archetype:
+One company as an example. The share of one Helsinki-listed company went through five long episodes between 2006
+and 2014, each sorted into a different archetype:
 
-![One company, five archetypes: Finnair, 2006 to 2014](docs/img/example_company.png)
+![One company, five archetypes, 2006 to 2014](docs/img/example_company.png)
 
 The line is the share price against the market, so a flat line means the share moved with the market. Blue bands are
 rises and orange bands are declines.
