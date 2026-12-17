@@ -99,32 +99,11 @@ The aim is to tell the archetypes apart early, from the releases a company publi
 
 The file in `reference/` imports other parts of the private pipeline and is here to be read, not run.
 
-## What is not here, and why
-
-- **No release texts.** The releases belong to the companies and distributors that publish them.
-- **No trained weights.**
-
 ## Running the tests
 
 ```
 pip install -r requirements.txt
 python -m pytest
-```
-
-## Example
-
-```python
-from release_labels.title_tags import tags
-from release_labels.precision_rules import amounts, drop
-
-tags("Inside information, profit warning: Talenom cuts its guidance for 2023")
-# ['profit_warning']
-
-amounts("The order is worth EUR 35 million.")
-# [35.0]
-
-drop("major_order", ["The order is worth EUR 5 million."], "news")
-# True: under 20 million, so the "major order" label is removed
 ```
 
 ## How it was built
