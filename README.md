@@ -59,10 +59,34 @@ This is why the model abstains: a label it is only half sure of is usually wrong
 
 ## Ongoing work: archetypes
 
-Labels say what a single release reports. The next step looks at longer share-price moves, rises and declines that
-last weeks to months, and sorts each one into an archetype: a class that says what came with the move, such as a
-rebound after a crash, a series of positive news, a guidance raise or a takeover offer. There are 16 rise and 16
-decline archetypes so far. The aim is to tell them apart early from the releases a company publishes.
+Labels say what a single release reports. The next step looks at longer share-price moves and asks what came with
+them. Every rise or decline of a Helsinki-listed share against the market, from 2000 to mid-2025, is an episode:
+6,811 in all (3,765 rises and 3,046 declines). Rules sort each episode into one of 16 rise or 16 decline archetypes.
+
+![The 10 most common rise archetypes](docs/img/rise_archetypes.png)
+
+Some examples, with the median move against the market and the median length in trading days:
+
+| Archetype | Episodes | Median move | Median length |
+| --- | ---: | ---: | ---: |
+| Rise: rebound after a crash or profit warning | 1,011 | +24% | 14 days |
+| Rise: single company news | 261 | +21% | 14 days |
+| Rise: series of positive news | 409 | +63% | 106 days |
+| Rise: guidance raise | 61 | +85% | 190 days |
+| Decline: reversal after a run-up | 529 | -21% | 29 days |
+| Decline: earnings miss | 146 | -18% | 34 days |
+| Decline: series of negative news | 362 | -49% | 250 days |
+| Decline: profit warning or guidance cut | 154 | -49% | 297 days |
+
+First findings:
+
+- **The most common rise has no news behind it.** It is a rebound after a crash or a profit warning, and days with a
+  release made only 2% of the move.
+- **Moves driven by releases are larger and slower.** A series of positive news or a guidance raise runs for months,
+  while a single piece of news is over in about three weeks.
+- **Many moves stay unexplained.** No release accounts for 32% of the rises and 45% of the declines.
+
+The aim is to tell the archetypes apart early, from the releases a company publishes.
 
 ## What is in this repository
 
