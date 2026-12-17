@@ -20,7 +20,7 @@ sentence in English and Finnish.
 | New CEO appointed | Management | "The board has appointed a new CEO, who will start in March." |
 | Change negotiations | Workforce | "The company starts change negotiations concerning its personnel in Finland." |
 
-![The 12 largest label groups](docs/img/label_groups.png)
+![The 12 largest label groups](docs/img/label_groups_dark.png)
 
 A release is labelled sentence by sentence, and one release can carry several labels. The hard part is the boundary
 between similar labels: an acquisition that is agreed or completed, a CEO of the company or of a subsidiary, profit
@@ -53,7 +53,7 @@ Measured on releases the model had not seen, against labels checked under the ru
 
 Calls in the model's highest confidence band (0.99 and above) were right 94% of the time.
 
-![How often a label is right, by the model's confidence](docs/img/confidence_bands.png)
+![How often a label is right, by the model's confidence](docs/img/confidence_bands_dark.png)
 
 This is why the model abstains: a label it is only half sure of is usually wrong, so those are left for a person.
 
@@ -63,7 +63,7 @@ Labels say what a single release reports. The next step looks at longer share-pr
 them. Every rise or decline of a Helsinki-listed share against the market, from 2000 to mid-2025, is an episode:
 6,811 in all (3,765 rises and 3,046 declines). Rules sort each episode into one of 16 rise or 16 decline archetypes.
 
-![The 10 most common rise archetypes](docs/img/rise_archetypes.png)
+![The 10 most common rise archetypes](docs/img/rise_archetypes_dark.png)
 
 Some examples, with the median move against the market and the median length in trading days:
 
@@ -81,7 +81,7 @@ Some examples, with the median move against the market and the median length in 
 One company as an example. The share of one Helsinki-listed company went through five long episodes between 2006
 and 2014, each sorted into a different archetype:
 
-![One company, five archetypes, 2006 to 2014](docs/img/example_company.png)
+![One company, five archetypes, 2006 to 2014](docs/img/example_company_dark.png)
 
 The line is the share price against the market, so a flat line means the share moved with the market. Blue bands are
 rises and orange bands are declines.
