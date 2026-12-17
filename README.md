@@ -51,7 +51,8 @@ Measured on releases the model had not seen, against labels checked under the ru
 | --- | ---: | ---: | ---: |
 | Random draw | 700 | 0.816 | 0.809 |
 
-Calls in the model's highest confidence band (0.99 and above) were right 94% of the time.
+Six in ten of the labels the model gives (798 of 1,313) come with a confidence of 0.99 or above, and those were
+right 94% of the time.
 
 ![How often a label is right, by the model's confidence](docs/img/confidence_bands_dark.png)
 
